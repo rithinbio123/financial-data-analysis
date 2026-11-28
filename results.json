@@ -1,0 +1,139 @@
+{
+  "train_rows": 1301,
+  "test_rows": 326,
+  "train_start": "2019-10-07",
+  "test_start": "2024-10-01",
+  "test_end": "2025-12-30",
+  "regression": {
+    "MAE": 9.624,
+    "RMSE": 12.049,
+    "R2": 0.9466,
+    "naive_baseline_MAE": 9.45
+  },
+  "classification": {
+    "Logistic Regression": {
+      "accuracy": 0.5,
+      "precision": 0.5238,
+      "recall": 0.5756,
+      "f1": 0.5485,
+      "confusion_matrix": [
+        [
+          64,
+          90
+        ],
+        [
+          73,
+          99
+        ]
+      ]
+    },
+    "Random Forest": {
+      "accuracy": 0.5153,
+      "precision": 0.5461,
+      "recall": 0.4826,
+      "f1": 0.5123,
+      "confusion_matrix": [
+        [
+          85,
+          69
+        ],
+        [
+          89,
+          83
+        ]
+      ]
+    }
+  },
+  "classification_baseline_accuracy": 0.5276,
+  "feature_importance": {
+    "Return_1d": 0.0957,
+    "Volume_change": 0.0709,
+    "MACD_signal": 0.07,
+    "BB_position": 0.0688,
+    "Close_lag5": 0.0684,
+    "Volatility_10": 0.0659,
+    "Price_vs_SMA20": 0.0655,
+    "EMA_20": 0.0625,
+    "SMA_20": 0.0578,
+    "MACD": 0.0577,
+    "Close_lag1": 0.0566,
+    "RSI_14": 0.0552,
+    "Close": 0.0535,
+    "SMA_50": 0.0526,
+    "Close_lag2": 0.0518,
+    "Close_lag3": 0.0472
+  },
+  "latest_signal": {
+    "date": "2025-12-30",
+    "last_close": 973.42,
+    "predicted_next_close": 977.8,
+    "probability_up": 0.487,
+    "trend": "DOWN"
+  },
+  "inputs": {
+    "ticker": "RELIANCE.NS",
+    "start": "2019-01-01",
+    "end": "2025-12-31",
+    "data_source": "synthetic",
+    "rows_downloaded": 1827,
+    "features_used": [
+      "Close",
+      "Close_lag1",
+      "Close_lag2",
+      "Close_lag3",
+      "Close_lag5",
+      "SMA_20",
+      "SMA_50",
+      "EMA_20",
+      "RSI_14",
+      "MACD",
+      "MACD_signal",
+      "Return_1d",
+      "Volatility_10",
+      "Volume_change",
+      "Price_vs_SMA20",
+      "BB_position"
+    ]
+  },
+  "financial_trend_analysis": {
+    "period_years": 7.0,
+    "total_return_pct": -3.37,
+    "cagr_pct": -0.49,
+    "annualized_volatility_pct": 19.03,
+    "sharpe_ratio": -0.03,
+    "max_drawdown_pct": -38.17,
+    "max_drawdown_date": "2024-08-22",
+    "best_day_pct": 4.47,
+    "worst_day_pct": -4.17,
+    "positive_days_pct": 50.6,
+    "current_trend": "Downtrend",
+    "time_in_regime_pct": {
+      "Downtrend": 54.4,
+      "Uptrend": 41.6,
+      "Sideways": 4.0
+    },
+    "golden_crosses": [
+      "2020-07-31",
+      "2021-09-20",
+      "2023-05-08",
+      "2025-01-14"
+    ],
+    "death_crosses": [
+      "2020-03-20",
+      "2020-11-09",
+      "2022-02-21",
+      "2024-03-22",
+      "2025-09-15"
+    ],
+    "yearly_returns_pct": {
+      "2019": 32.48,
+      "2020": -16.59,
+      "2021": 4.47,
+      "2022": -24.48,
+      "2023": 26.42,
+      "2024": -20.76,
+      "2025": 10.65
+    },
+    "risk_free_rate_used": 0.0
+  }
+}
